@@ -3,240 +3,161 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Rajkumar K – Full Stack Engineer</title>
-<meta name="description" content="Full stack engineer with 3+ years building Spring Boot services, REST APIs, and React and Angular apps. Creator of ResumeAI Pro, a live LLM-powered product.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%92%BB%3C/text%3E%3C/svg%3E">
+<title>Rajkumar K – Full Stack Software Engineer</title>
+<meta name="description" content="Full stack software engineer with 3+ years building Java and Spring Boot services and React and Angular apps for 200+ users. Creator of ResumeAI Pro, a live LLM-powered product. Open to internships and full-time roles.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%231d4ed8'/%3E%3Ctext x='50' y='68' font-size='56' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='white'%3ERK%3C/text%3E%3C/svg%3E">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@500;600&display=swap" rel="stylesheet">
 <style>
-:root{
-  --bg:#f7f8f6; --surface:#ffffff; --ink:#16222b; --muted:#56646e;
-  --line:#dde2de; --accent:#0b6b5c; --accent-ink:#ffffff; --tint:#e6f1ee;
-}
-@media (prefers-color-scheme:dark){
-  :root{--bg:#0f1719; --surface:#162124; --ink:#e8eeec; --muted:#9aaaa7;
-    --line:#26363a; --accent:#5fd0b8; --accent-ink:#0a1614; --tint:#17302d;}
-}
+:root{--bg:#f4f5f7;--surface:#fff;--ink:#111827;--muted:#4b5563;--line:#e3e6ea;--accent:#1d4ed8;--accent-ink:#fff;--tint:#e8eefc}
+@media (prefers-color-scheme:dark){:root{--bg:#0e1116;--surface:#161b22;--ink:#e6eaf0;--muted:#a3adba;--line:#262d36;--accent:#7aa2ff;--accent-ink:#0b1020;--tint:#18233f}}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:4.5rem}
-body{font-family:'IBM Plex Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;font-size:1rem}
+html{scroll-behavior:smooth;scroll-padding-top:1.5rem}
+body{font-family:'IBM Plex Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
 a{color:var(--accent)}
-a:focus-visible,.btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
-.wrap{max-width:880px;margin:0 auto;padding:0 1.5rem}
-
-/* nav */
-header{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line)}
-header .wrap{display:flex;justify-content:space-between;align-items:center;height:3.5rem}
-.logo{font-family:'IBM Plex Serif',serif;font-weight:600;text-decoration:none;color:var(--ink)}
-nav{display:flex;gap:1.4rem}
-nav a{color:var(--muted);text-decoration:none;font-size:.92rem}
-nav a:hover{color:var(--accent)}
-
-/* hero */
-.hero{padding:5rem 0 4rem}
-.hero h1{font-family:'IBM Plex Serif',serif;font-weight:600;font-size:clamp(2.6rem,7vw,4.4rem);line-height:1.05;letter-spacing:-.02em}
-.role{font-size:1.25rem;color:var(--accent);font-weight:500;margin:.9rem 0 1.4rem}
-.lead{max-width:60ch;color:var(--muted);font-size:1.08rem}
-.facts{display:flex;flex-wrap:wrap;gap:.5rem 1.6rem;margin:1.6rem 0 2rem;color:var(--muted);font-size:.92rem;list-style:none}
-.facts strong{color:var(--ink);font-weight:500}
-.actions{display:flex;flex-wrap:wrap;gap:.8rem}
-.btn{display:inline-block;padding:.7rem 1.3rem;border-radius:.5rem;font-weight:500;text-decoration:none;font-size:.95rem;border:1px solid var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+.layout{display:grid;grid-template-columns:300px 1fr;gap:3.5rem;max-width:1040px;margin:0 auto;padding:0 1.5rem}
+aside{position:sticky;top:0;align-self:start;height:100vh;padding:3rem 0;display:flex;flex-direction:column;gap:1.4rem}
+aside h1{font-family:'IBM Plex Serif',serif;font-weight:600;font-size:2.2rem;line-height:1.1;letter-spacing:-.02em}
+.role{color:var(--accent);font-weight:500;margin-top:.4rem}
+.meta{color:var(--muted);font-size:.93rem}
+.status{background:var(--tint);color:var(--accent);padding:.55rem .8rem;border-radius:.5rem;font-size:.9rem;font-weight:500}
+.btns{display:flex;flex-direction:column;gap:.5rem}
+.btn{display:block;text-align:center;padding:.6rem 1rem;border-radius:.5rem;font-weight:500;font-size:.93rem;text-decoration:none;border:1px solid var(--accent);color:var(--accent)}
 .btn.primary{background:var(--accent);color:var(--accent-ink)}
-.btn.ghost{color:var(--accent);background:transparent}
 .btn:hover{opacity:.88}
-
-/* sections */
-section{padding:3.5rem 0;border-top:1px solid var(--line)}
-h2{font-family:'IBM Plex Serif',serif;font-weight:600;font-size:1.8rem;margin-bottom:1.8rem;letter-spacing:-.01em}
-
-/* projects */
-.project{background:var(--surface);border:1px solid var(--line);border-radius:.75rem;padding:1.6rem;margin-bottom:1.2rem}
-.project.main{border-color:var(--accent);box-shadow:inset 4px 0 0 var(--accent)}
-.project h3{font-size:1.15rem;font-weight:600}
-.badge{display:inline-block;background:var(--tint);color:var(--accent);font-size:.8rem;font-weight:500;padding:.15rem .6rem;border-radius:1rem;margin-left:.5rem;vertical-align:middle}
-.project p{color:var(--muted);margin:.6rem 0 .9rem;max-width:68ch}
-.project ul{margin:0 0 1rem 1.2rem;color:var(--muted)}
-.project li{margin-bottom:.25rem}
-.stack{display:flex;flex-wrap:wrap;gap:.4rem;list-style:none;margin:0 0 1rem}
-.stack li{font-size:.82rem;border:1px solid var(--line);border-radius:.3rem;padding:.1rem .55rem;margin:0;color:var(--muted)}
+nav{display:flex;flex-direction:column;gap:.3rem;margin-top:auto}
+nav a{color:var(--muted);text-decoration:none;font-size:.93rem;padding:.2rem 0}
+nav a:hover{color:var(--accent)}
+.social{display:flex;gap:1.2rem;font-size:.9rem}
+main{padding:3rem 0 4rem;min-width:0}
+section{margin-bottom:3.2rem}
+h2{font-family:'IBM Plex Serif',serif;font-weight:600;font-size:1.5rem;margin-bottom:1.2rem;padding-bottom:.6rem;border-bottom:1px solid var(--line)}
+.about{font-size:1.08rem;max-width:62ch}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:.6rem;padding:1.4rem 1.5rem;margin-bottom:1rem}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.1rem 1rem}
+.card h3{font-size:1.05rem;font-weight:600}
+.when{color:var(--muted);font-size:.9rem}
+.org{color:var(--accent);font-weight:500;font-size:.95rem;margin-bottom:.7rem}
+.card p{color:var(--muted);margin:.4rem 0 .7rem;max-width:66ch}
+.card ul.pts{margin:.4rem 0 .8rem 1.15rem;color:var(--muted)}
+.pts li{margin-bottom:.35rem;max-width:68ch}
+.pts b{color:var(--ink);font-weight:600}
+.stack{display:flex;flex-wrap:wrap;gap:.35rem;list-style:none;margin:.2rem 0 .8rem}
+.stack li{font-size:.8rem;border:1px solid var(--line);border-radius:.3rem;padding:.05rem .5rem;color:var(--muted)}
 .links{display:flex;gap:1.2rem;font-size:.92rem;font-weight:500}
-
-/* experience */
-.job{margin-bottom:2.2rem}
-.job-head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.2rem 1rem}
-.job h3{font-size:1.1rem;font-weight:600}
-.when{color:var(--muted);font-size:.92rem}
-.where{color:var(--accent);font-weight:500;margin-bottom:.6rem}
-.job ul{margin-left:1.2rem;color:var(--muted)}
-.job li{margin-bottom:.4rem;max-width:70ch}
-
-/* skills */
-.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.6rem 2rem}
-.skills h3{font-size:.95rem;font-weight:600;margin-bottom:.4rem}
-.skills p{color:var(--muted);font-size:.95rem}
-
-/* education */
-.edu-item{margin-bottom:1.4rem}
-.edu-item h3{font-size:1.05rem;font-weight:600}
-.edu-item p{color:var(--muted)}
-
-/* contact */
-.contact p{color:var(--muted);max-width:56ch;margin-bottom:1.4rem}
-.contact-list{list-style:none;display:grid;gap:.4rem}
-.contact-list span{display:inline-block;width:5.5rem;color:var(--muted)}
-
-footer{border-top:1px solid var(--line);padding:1.6rem 0;color:var(--muted);font-size:.88rem}
-
-@media (max-width:640px){
-  nav{gap:.9rem}
-  nav a{font-size:.85rem}
-  .hero{padding:3rem 0 2.5rem}
-  .logo{display:none}
-  header .wrap{justify-content:center}
+.featured{border-color:var(--accent)}
+.skills{display:grid;grid-template-columns:9rem 1fr;gap:.7rem 1rem}
+.skills dt{font-weight:600;font-size:.95rem}
+.skills dd{color:var(--muted);font-size:.95rem}
+.edu{margin-bottom:1.1rem}
+.edu h3{font-size:1.02rem;font-weight:600}
+.edu p{color:var(--muted)}
+footer{color:var(--muted);font-size:.85rem;padding-top:1rem}
+@media (max-width:820px){
+ .layout{grid-template-columns:1fr;gap:0}
+ aside{position:static;height:auto;padding:2rem 0 1rem}
+ nav{flex-direction:row;flex-wrap:wrap;gap:.3rem 1.2rem;margin-top:0}
+ .btns{flex-direction:row;flex-wrap:wrap}.btn{flex:1 1 40%}
+ main{padding-top:1.5rem}
+ .skills{grid-template-columns:1fr;gap:.1rem}.skills dd{margin-bottom:.7rem}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-
-<header>
-  <div class="wrap">
-    <a class="logo" href="#top">Rajkumar Korva</a>
-    <nav aria-label="Main">
-      <a href="#projects">Projects</a>
-      <a href="#experience">Experience</a>
-      <a href="#skills">Skills</a>
-      <a href="#education">Education</a>
-      <a href="#contact">Contact</a>
-    </nav>
+<div class="layout">
+<aside>
+  <div>
+    <h1>Rajkumar K</h1>
+    <p class="role">Full Stack Software Engineer</p>
+    <p class="meta">St. Louis, MO</p>
   </div>
-</header>
-
-<main id="top">
-  <div class="wrap">
-
-    <div class="hero">
-      <h1>Rajkumar Korva</h1>
-      <p class="role">Full stack engineer</p>
-      <p class="lead">I build reliable backend services and the web apps on top of them. Over 3 years I have shipped Spring Boot APIs, React and Angular front ends, and data pipelines for enterprise systems used by 200+ people. Most recently I built and launched ResumeAI Pro, a live product powered by LLM APIs.</p>
-      <ul class="facts">
-        <li><strong>Based in</strong> St. Louis, MO</li>
-        <li><strong>Studying</strong> M.S. Computer and Information Sciences, 4.0 GPA</li>
-        <li><strong>Graduating</strong> May 2027</li>
-        <li><strong>Looking for</strong> full-time software engineering roles</li>
-      </ul>
-      <div class="actions">
-        <a class="btn primary" href="#projects">See my projects</a>
-        <a class="btn ghost" href="mailto:rajkumar2025usa@gmail.com">Email me</a>
-      </div>
-    </div>
-
-    <section id="projects">
-      <h2>Projects</h2>
-
-      <article class="project main">
-        <h3>ResumeAI Pro <span class="badge">Live product</span></h3>
-        <p>An AI-powered career platform. It takes a user’s documents and context, sends them through LLM APIs (Claude), and returns structured, ready-to-use results.</p>
-        <ul>
-          <li>Designed, built, and launched the full product on my own.</li>
-          <li>Built the backend services and REST APIs for document processing, context management, and real-time AI responses.</li>
-          <li>Iterated on output quality using user feedback.</li>
-        </ul>
-        <ul class="stack"><li>React</li><li>Node.js</li><li>REST APIs</li><li>Claude API</li><li>Azure</li><li>CI/CD</li></ul>
-        <div class="links">
-          <a href="https://rajkorva.github.io/resumeai-pro" target="_blank" rel="noopener">Open live demo</a>
-          <a href="https://github.com/Rajkorva/resumeai-pro" target="_blank" rel="noopener">View code</a>
-        </div>
-      </article>
-
-      <article class="project">
-        <h3>HRMS portals</h3>
-        <p>Human resource management front ends for an enterprise HR system, built twice so I could compare frameworks: once in Angular and once in React. Both talk to Spring Boot APIs.</p>
-        <ul class="stack"><li>Angular 18</li><li>React</li><li>Redux</li><li>TypeScript</li><li>Bootstrap</li><li>Spring Boot</li></ul>
-        <div class="links">
-          <a href="https://github.com/Rajkorva/HRMS-AngularSuite" target="_blank" rel="noopener">Angular code</a>
-          <a href="https://github.com/Rajkorva/HRMS-ReactPortal" target="_blank" rel="noopener">React code</a>
-        </div>
-      </article>
-
-      <article class="project">
-        <h3>Accounting and data pipelines</h3>
-        <p>Backend work for the accounting module at DAX Consulting: event-driven pipelines for invoice generation and data updates, built for reliability, clear error handling, and low latency.</p>
-        <ul class="stack"><li>Java</li><li>Spring Boot</li><li>MySQL</li><li>Stored procedures</li><li>Azure Functions</li></ul>
-      </article>
-    </section>
-
-    <section id="experience">
-      <h2>Experience</h2>
-
-      <div class="job">
-        <div class="job-head">
-          <h3>Full Stack Engineer</h3>
-          <span class="when">Jun 2022 – Jul 2025</span>
-        </div>
-        <p class="where">DAX Consulting, Hyderabad, India</p>
-        <ul>
-          <li>Built and maintained backend services and REST APIs for HRMS, Accounting, Sales, and Purchase systems used by 200+ internal users.</li>
-          <li>Designed and delivered 15+ Spring Boot services in an n-tier architecture, including data ingestion, transformation, and structured storage with access controls.</li>
-          <li>Owned backend and API development for the Accounting module, including automated pipelines for invoice processing, expense tracking, and real-time reporting.</li>
-          <li>Worked with product managers, business analysts, and engineers to turn requirements into tasks and reusable features.</li>
-          <li>Wrote unit and API tests, reviewed code, and kept documentation for services, data flows, and APIs.</li>
-        </ul>
-      </div>
-
-      <div class="job">
-        <div class="job-head">
-          <h3>Summer Intern</h3>
-          <span class="when">Apr 2022 – Jun 2022</span>
-        </div>
-        <p class="where">Indian Institute of Technology Hyderabad</p>
-      </div>
-    </section>
-
-    <section id="skills">
-      <h2>Skills</h2>
-      <div class="skills">
-        <div><h3>Languages</h3><p>Java, TypeScript, JavaScript (ES6+), Python, SQL, C</p></div>
-        <div><h3>Front end</h3><p>React, Angular, Redux, HTML and CSS, Bootstrap</p></div>
-        <div><h3>Back end</h3><p>Spring Boot, Spring MVC, Node.js, REST APIs, microservices, JWT and access control</p></div>
-        <div><h3>AI</h3><p>LLM integration (Claude), prompt engineering, retrieval-augmented generation, AI agent workflows</p></div>
-        <div><h3>Data</h3><p>MySQL, SQL optimization, stored procedures, relational design and data modeling</p></div>
-        <div><h3>Cloud and tools</h3><p>Azure, Azure Functions, CI/CD, Git, Maven, Postman, unit and API testing</p></div>
-      </div>
-    </section>
-
-    <section id="education">
-      <h2>Education</h2>
-      <div class="edu-item">
-        <h3>M.S., Computer and Information Sciences</h3>
-        <p>Southeast Missouri State University, Cape Girardeau, MO<br>Aug 2025 – May 2027 (expected), 4.0 GPA</p>
-      </div>
-      <div class="edu-item">
-        <h3>B.Tech</h3>
-        <p>IIIT Basar (RGUKT), Telangana, India<br>Jul 2019 – May 2023</p>
-      </div>
-      <div class="edu-item">
-        <h3>Certifications</h3>
-        <p>Java and SQL certifications from CodeChef. Solved 100+ data structures and algorithms problems in Java.</p>
-      </div>
-    </section>
-
-    <section id="contact" class="contact">
-      <h2>Contact</h2>
-      <p>I’m looking for a full-time software engineering role starting after I graduate in May 2027. The fastest way to reach me is email.</p>
-      <ul class="contact-list">
-        <li><span>Email</span><a href="mailto:rajkumar2025usa@gmail.com">rajkumar2025usa@gmail.com</a></li>
-        <li><span>Phone</span><a href="tel:+13146247245">(314) 624-7245</a></li>
-        <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/korva-rajkumar-140647227" target="_blank" rel="noopener">korva-rajkumar-140647227</a></li>
-        <li><span>GitHub</span><a href="https://github.com/Rajkorva" target="_blank" rel="noopener">Rajkorva</a></li>
-      </ul>
-    </section>
-
+  <p class="status">Open to internships and full-time roles</p>
+  <p class="meta">M.S. Computer and Information Sciences, Southeast Missouri State University. 4.0 GPA, graduating May 2027.</p>
+  <div class="btns">
+    <a class="btn primary" href="mailto:rajkumar2025usa@gmail.com">Email me</a>
+    <a class="btn" href="https://www.linkedin.com/in/rajkumar-k-140647227" target="_blank" rel="noopener">View LinkedIn profile</a>
   </div>
+  <div class="social">
+    <a href="https://github.com/Rajkorva" target="_blank" rel="noopener">GitHub</a>
+  </div>
+  <nav aria-label="Main">
+    <a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a>
+  </nav>
+</aside>
+
+<main>
+<section id="about">
+  <h2>About</h2>
+  <p class="about">Full stack engineer with 3+ years building Java and Spring Boot services and React and Angular front ends for enterprise systems used by 200+ people. I own features from requirements through production release on Azure. I also built and launched ResumeAI Pro, a live product that uses the Claude API.</p>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <article class="card">
+    <div class="head"><h3>Full Stack Engineer</h3><span class="when">Jun 2022 – Jul 2025</span></div>
+    <p class="org">DAX Consulting, Hyderabad, India</p>
+    <ul class="pts">
+      <li>Built and maintained HRMS, Sales, Purchase, and Accounting web applications with Java, Spring Boot, React, Angular 18, Redux, and MySQL, serving <b>200+ internal users</b>.</li>
+      <li>Designed and delivered <b>15+ RESTful Spring Boot services</b> in an n-tier architecture, using Hibernate/ORM, SQL queries, and stored procedures.</li>
+      <li>Owned the Accounting Module from requirements to production on Azure App Service with CI/CD.</li>
+      <li>Used Azure Functions for event-driven invoice processing, cutting the billing cycle <b>from hours to seconds</b>.</li>
+      <li>Automated invoicing, purchase order, and expense workflows, reducing manual data entry by <b>about 40%</b>.</li>
+      <li>Built responsive, WCAG-compliant UIs and tested critical endpoints with Postman, working with analysts, QA, and designers in Agile/Scrum sprints.</li>
+    </ul>
+    <ul class="stack"><li>Java</li><li>Spring Boot</li><li>React</li><li>Angular 18</li><li>Redux</li><li>MySQL</li><li>Azure</li></ul>
+  </article>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <article class="card featured">
+    <div class="head"><h3>ResumeAI Pro</h3><span class="when">2025 – 2026 · Live product</span></div>
+    <p>An AI career platform that uses the Claude API to generate tailored resumes, ATS scores, cover letters, and LinkedIn bios. Built and launched on my own.</p>
+    <ul class="pts">
+      <li>React front end and Node.js REST backend for document processing and real-time AI responses.</li>
+      <li>User authentication and Stripe subscription billing with three pricing tiers.</li>
+      <li>Deployed on Azure with a CI/CD pipeline.</li>
+    </ul>
+    <ul class="stack"><li>React</li><li>Node.js</li><li>Claude API</li><li>Stripe</li><li>Azure</li><li>CI/CD</li></ul>
+    <div class="links"><a href="https://rajkorva.github.io/resumeai-pro" target="_blank" rel="noopener">Live demo</a><a href="https://github.com/Rajkorva/resumeai-pro" target="_blank" rel="noopener">Source code</a></div>
+  </article>
+
+  <article class="card">
+    <div class="head"><h3>HRMS Platform</h3><span class="when">Work project · DAX Consulting</span></div>
+    <p>HR system covering onboarding, employee lifecycle, project allocation, and milestone invoicing. I built the front end twice, in Angular 18 and in React, on one shared Spring Boot REST API and MySQL database.</p>
+    <ul class="stack"><li>Angular 18</li><li>React</li><li>Redux</li><li>TypeScript</li><li>Spring Boot</li><li>MySQL</li></ul>
+    <div class="links"><a href="https://github.com/Rajkorva/HRMS-AngularSuite" target="_blank" rel="noopener">Angular code</a><a href="https://github.com/Rajkorva/HRMS-ReactPortal" target="_blank" rel="noopener">React code</a></div>
+  </article>
+
+  <article class="card">
+    <div class="head"><h3>Accounting Module</h3><span class="when">Work project · DAX Consulting</span></div>
+    <p>Expense tracking, automated invoice generation, and real-time reporting dashboards on 15+ Spring Boot REST APIs, with Azure Functions handling invoice events.</p>
+    <ul class="stack"><li>Angular 18</li><li>Spring Boot</li><li>MySQL</li><li>Azure App Service</li><li>Azure Functions</li></ul>
+  </article>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <dl class="skills">
+    <dt>Languages</dt><dd>Java, TypeScript, JavaScript (ES6+), SQL</dd>
+    <dt>Backend</dt><dd>Spring Boot, Spring MVC, Hibernate, REST APIs, microservices, Node.js, JWT authentication</dd>
+    <dt>Frontend</dt><dd>React, Angular 18, Redux, HTML5, CSS3, Bootstrap, WCAG accessibility</dd>
+    <dt>Data</dt><dd>MySQL, stored procedures, SQL optimization, relational design</dd>
+    <dt>Cloud and tools</dt><dd>Azure App Service, Azure Functions, CI/CD, Git, Maven, Postman</dd>
+    <dt>AI</dt><dd>Claude API integration, prompt engineering</dd>
+  </dl>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <div class="edu"><h3>M.S., Computer and Information Sciences</h3><p>Southeast Missouri State University, Cape Girardeau, MO · Aug 2025 – May 2027 (expected) · 4.0 GPA</p></div>
+  <div class="edu"><h3>B.Tech., Computer Science and Engineering</h3><p>IIIT Basar (RGUKT), Telangana, India · 2019 – 2023</p></div>
+  <div class="edu"><h3>Certifications</h3><p>Java and SQL, CodeChef</p></div>
+</section>
+
+<footer>© 2026 Rajkumar K · St. Louis, MO</footer>
 </main>
-
-<footer>
-  <div class="wrap">© 2026 Rajkumar Korva. St. Louis, MO.</div>
-</footer>
-
+</div>
 </body>
 </html>
